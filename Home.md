@@ -7,10 +7,15 @@ This is the source folder which will be scanned for media. The folder needs to b
 For example:
 
 Windows:
+
 `C:\Users\HaveAGitGat\Desktop\Input`
+
 Linux:
+
 `/home/haveagitgat/Desktop/Input`
+
 macOS:
+
 `/Users/haveagitgat/Desktop/Input`
 
 The source folder path is expandable (press enter to create a new line). If you want to specify multiple source folders, make sure each source folder path is on its own line.
@@ -26,7 +31,9 @@ If "Temporary conversion folder?" is checked, then Handbrake will convert files 
 You'll then to specify destination folder paths. Again, you'll need to specify as many destination folders as source folders. Files from your first source folder will end up in your first destination folder, your second source folder files in your second destination folder and so on.
 
 `First source folder ---------> First temporary conversion folder ---------> First destination folder`
+
 `Second source folder ---------> Second temporary conversion folder ---------> Second destination folder`
+
 etc
 
 ## Standard preset
@@ -40,7 +47,9 @@ https://handbrake.fr/docs/en/latest/workflow/select-preset.html
 If "Custom preset" then you need to enter your own custom preset. HBBB covers the "HandBrakeCLI -i source -o destination" part of the HandBrakeCLI input so you need to enter the conversion parameters. For example:
 
 `-e x264 -q 20 -B`
+
 `-Z "Very Fast 1080p30"`
+
 `-Z "Very Fast 480p30"`
 
 You can also link to a custom preset that's been exported from the official HandBrake GUI application for example:
@@ -50,7 +59,9 @@ You can also link to a custom preset that's been exported from the official Hand
 Each custom preset needs to be on its own line and, similar to the folders, there need to be as many custom presets as source folders.                
                             
 `First source folder ---------> First temporary conversion folder ---------> First destination folder @ Custom preset 1`
+
 `Second source folder ---------> Second temporary conversion folder ---------> Second destination folder @ Custom preset 2`
+
 etc                        
 
 See the following image for guidance:                           
