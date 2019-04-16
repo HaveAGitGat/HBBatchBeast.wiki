@@ -1,4 +1,4 @@
-# HBBatchBeast wiki
+# HBBatchBeast Wiki
 
 
 ## Source folders
