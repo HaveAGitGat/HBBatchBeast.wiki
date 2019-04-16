@@ -54,7 +54,7 @@ If "Custom preset" then you need to enter your own custom preset. HBBB covers th
 
 You can also link to a custom preset that's been exported from the official HandBrake GUI application for example:
 
-"C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"  
+--preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"  
 
 Each custom preset needs to be on its own line and, similar to the folders, there need to be as many custom presets as source folders.                
                             
