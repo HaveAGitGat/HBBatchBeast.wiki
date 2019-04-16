@@ -1,7 +1,7 @@
-Welcome to the HBBatchBeast wiki!
+# HBBatchBeast wiki
 
 
-# Source folders
+## Source folders
 
 This is the source folder which will be scanned for media. The folder needs to be entered with no trailing slash.
 For example:
