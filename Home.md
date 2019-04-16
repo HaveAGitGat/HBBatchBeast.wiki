@@ -157,7 +157,9 @@ This setting applies to both the "Video health check" and "Scan and convert" pro
 
 ## Email settings
 
-Fill in details to receive email notifications if an error is encountered during health check or conversion/folder watching. Won't work with accounts that require 2FA. May need to enable access to less secure apps on Gmail accounts.                
+Fill in details to receive email notifications if an error is encountered during health check or conversion/folder watching. Won't work with accounts that require 2FA. You need to enable access to less secure apps on Gmail accounts. See more here: https://support.google.com/a/answer/6260879?hl=en
+
+For example:               
                                 
 `Email: e.g. example@exampleemail.com`
  
