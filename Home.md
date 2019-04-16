@@ -133,13 +133,13 @@ Produce a file list showing information on what HBBB will attempt to do with the
 
 ### Scan and convert button
 
-This first carry out the "Scan only" step and will then proceed with converting/skipping/copying files based on what HBBB has been configured to do.
+This first carries out the "Scan only" step and will then proceed with converting/skipping/copying files based on what HBBB has been configured to do.
 
 # Video health check
 
 There is also a health check feature which can scan for corrupt video files using Handbrakes's '--scan' feature, although this is not always accurate.
 
-This uses Handbrakes inbuilt '--scan' feature it uses to scan a video for information. If an error is thrown during this process, the file my be corrupt. It is not 100% accurate so should only be used as guidance. For example, MPEG files consistently give errors even though the files are fine.
+This uses Handbrakes inbuilt '--scan' feature it uses to scan a video for information. If an error is thrown during this process, the file may be corrupt. It is not 100% accurate so should only be used as guidance. For example, MPEG files consistently give errors even though the files are fine.
 
 ## Move corrupt files into the following folder?
 
@@ -151,13 +151,13 @@ To save on processing power, HBBB saves a list of any files which have already b
                                 
 # System settings
 
-## Number of simulataneous Handbrake instances to use?
+## Number of simultaneous Handbrake instances to use?
 
 This setting applies to both the "Video health check" and "Scan and convert" processes. Specify how many HandBrake threads to use. There is no maximum although it's recommended not to use more than 4. A higher amount may freeze your computer.
 
 ## Email settings
 
-Fill in details to receive email notifications if an error is encountered during health check or conversion/folder watching. Won't work with accounts that require 2FA. You need to enable access to less secure apps on Gmail accounts. See more here: https://support.google.com/a/answer/6260879?hl=en
+Fill in details to receive email notifications if an error is encountered during a health check or conversion/folder watching. Won't work with accounts that require 2FA. You need to enable access to less secure apps on Gmail accounts. See more here: https://support.google.com/a/answer/6260879?hl=en
 
 For example:               
                                 
