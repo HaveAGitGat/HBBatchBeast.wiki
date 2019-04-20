@@ -56,6 +56,9 @@ You can also link to a custom preset that's been exported from the official Hand
 
 `--preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"`  
 
+If you're having trouble with custom presets, it may be due to a known bug with the HandBrakeCLI (will be fixed in next HandBrakeCLI release). Please see this for a temporary solution: [Remove '"PictureRotate": "0:0"' from the JSON preset.](https://github.com/HandBrake/HandBrake/issues/2047)
+
+
 Each custom preset needs to be on its own line and, similar to the folders, there need to be as many custom presets as source folders.                
                             
 `First source folder ---------> First temporary conversion folder ---------> First destination folder @ Custom preset 1`
