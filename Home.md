@@ -89,18 +89,31 @@ If this is selected, then if a conversion attempt is successful, the source file
 
 # Advanced settings
 
-## File type filter
+## Include these file types:
 
 Enter the file types to scan for. Each type needs to be separated by a comma. The default entry is:
 
 `mp4,mkv,mov,m4v,mpg,mpeg,avi,flv,webm,wmv,vob,evo,mts,m2ts,ts,iso,`
 
 
-## File title word filter
+## Exclude file names which include any of these words:
 
 Enter keywords to be filtered out when scanning for files. For example, if "720p" is entered, then any files with "720p" in the title will not be converted. Again, keywords need to be separated by a comma. For example, enter the following in the filter box:
 
 `720p,Sample,Trailer`
+
+## Include files with any or all of these properties:
+
+Here you can input video and audio properties that files must have in order to be converted (info extracted using FFMPEG). The properties must be separated by a comma. Use the media info viewer tool to help determine what properties you'd like to include. Make sure to put a comma after the last property. For example, to only convert files which are encoded using h264 and aac stereo audio:
+
+`codec_name: 'h264',codec_name: 'aac',channel_layout: 'stereo',`
+
+It's worth nothing that this property check is done once the conversion process starts (to save time while building the queue), so although files may appear in the conversion queue, they will be skipped/included if the correct conditions are met.
+
+## Exclude files with any or all of these properties:
+
+The opposite of the above.
+
                            
 ## Copy filtered files to destination?
 
@@ -111,6 +124,12 @@ If you select this option, then files filtered in the "File title word filter" s
 Select this checkbox if you'd like HBBB to automatically replace the original source file if the new file is smaller. If the new file is not smaller, then it will be left in the destination folder. 
 
 Once HBBB has attempted to compress a specific file, it will add that file path to a cache so that it won't be attempted again in future. You can view/edit/clear the cache using the yellow buttons.
+
+## Replace original file always?
+
+The original file will be replaced regardless of whether the new file is larger or smaller.
+
+## Copy subtitle (srt) files to destination?
 
 ## Automatically create temp/destination folders if they don't exist?
 
