@@ -117,7 +117,7 @@ The opposite of the above.
                            
 ## Copy filtered files to destination?
 
-If you select this option, then files filtered in the "File title word filter" section will be directly copied to destination folder. 
+If you select this option, then files which have been excluded from conversion will be copied directly to the destination folder. Note this also applies to files excluded because they don't meet the "Include" property conditions so don't accidentally copy you're entire library when you're only trying to convert a few files.
 
 ## Replace original file if converted file is smaller?(Compress attempt)?
 
@@ -175,7 +175,11 @@ To save on processing power, HBBB saves a list of any files which have already b
 
 ## Number of simultaneous Handbrake instances to use?
 
-This setting applies to both the "Video health check" and "Scan and convert" processes. Specify how many HandBrake threads to use. There is no maximum although it's recommended not to use more than 4. A higher amount may freeze your computer.
+This setting applies to both the "Video health check" and "Scan and convert" processes. Specify how many HandBrake threads to use. There is no maximum although it's recommended not to use more than 4. A higher amount may freeze your computer if it's not very powerful
+
+## Queue size view limit
+
+Large queue sizes can make the interface lag and impact performance. To combat this, HBBB can be set to automatically hide queues larger than the specified limit (default 1000 items).
 
 ## Email settings
 
