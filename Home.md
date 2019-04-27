@@ -104,13 +104,13 @@ Enter keywords to be filtered out when scanning for files. For example, if "720p
 
 ## Include files with any or all of these properties:
 
-Here you can input video and audio properties that files must have in order to be converted (info extracted using FFMPEG). The properties must be separated by a comma. Use the media info viewer tool to help determine what properties you'd like to include. Make sure to put a comma after the last property. For example, to only convert files which are encoded using h264 and aac stereo audio:
+Here you can input video and audio properties that files must have in order to be converted (info extracted using FFPROBE). The properties must be separated by a comma. Use the media info viewer tool to help determine what properties you'd like to include. Make sure to put a comma after the last property. For example, to only convert files which are encoded using h264 and aac stereo audio:
 
 `codec_name: 'h264',codec_name: 'aac',channel_layout: 'stereo',`
 
 It's worth nothing that this property check is done once the conversion process starts (to save time while building the queue), so although files may appear in the conversion queue, they will be skipped/included if the correct conditions are met.
 
-If FFMPEG is able to extract properties, then an 'OK' will appear in the "FFMPEG inspect" in the queue view.
+If FFPROBE is able to extract properties, then an 'OK' will appear in the "FFPROBE" column in the queue view.
 
 ## Exclude files with any or all of these properties:
 
