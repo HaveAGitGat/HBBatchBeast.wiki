@@ -110,6 +110,8 @@ Here you can input video and audio properties that files must have in order to b
 
 It's worth nothing that this property check is done once the conversion process starts (to save time while building the queue), so although files may appear in the conversion queue, they will be skipped/included if the correct conditions are met.
 
+If FFMPEG is able to extract properties, then an 'OK' will appear in the "FFMPEG inspect" in the queue view.
+
 ## Exclude files with any or all of these properties:
 
 The opposite of the above.
