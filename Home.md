@@ -36,6 +36,8 @@ You'll then to specify destination folder paths. Again, you'll need to specify a
 
 etc
 
+HBBB won't work properly if you set the destination folder the same as, or within, the source folder. Please check [this](https://github.com/HaveAGitGat/HBBatchBeast/issues/31) if you're looking to replace files in the source folder.
+
 ## HandBrake / FFmpeg
 HBBB can be used with both HandBrake and FFmpeg, the only difference is that conversion percentages are not given when using FFmpeg.
 
