@@ -147,6 +147,8 @@ This is a small tool to analyse file properties with in order to help you determ
 
 If you're looking to exclude files like this from being converted, then you can put several file properties into the "Exclude files with any or all of these properties" box and check the checkbox next to 'all' instead of 'any', like so:
 
+'codec_name: 'h264',codec_long_name: 'H.264 / AVC / MPEG-4 AVC / MPEG-4,'
+
 ![Screenshot](https://i.imgur.com/VRPZNqC.png)
 
 
