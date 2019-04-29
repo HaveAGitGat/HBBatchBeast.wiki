@@ -36,6 +36,11 @@ You'll then to specify destination folder paths. Again, you'll need to specify a
 
 etc
 
+## HandBrake / FFmpeg
+HBBB can be used with both HandBrake and FFmpeg, the only difference is that conversion percentages are not given when using FFmpeg.
+
+FFprobe is used with both HandBrake mode and FFmpeg mode to extract file property information such as codec, resolution etc for the 'Health check' feature and for excluding/including file properties.
+
 ## Standard preset
 
 Select the HandBrake preset you'd like to convert your files with. If "Standard preset" is selected, then all files in the folders selected will be converted using the specified Handbrake preset. You can find more about HandBrake presets here:
@@ -110,11 +115,32 @@ Here you can input video and audio properties that files must have in order to b
 
 It's worth nothing that this property check is done once the conversion process starts (to save time while building the queue), so although files may appear in the conversion queue, they will be skipped/included if the correct conditions are met.
 
-If FFPROBE is able to extract properties, then an 'OK' will appear in the "FFPROBE" column in the queue view.
+If FFprobe is able to extract properties, then an 'OK' will appear in the "FFPROBE" column in the queue view.
 
 ## Exclude files with any or all of these properties:
 
 The opposite of the above.
+
+## Media info viewer tool
+
+This is a small tool to analyse file properties with in order to help you determine which properties you'd like to include/exclude in the above options. It uses FFprobe to return information. Drag and drop files into the grey box to analyse them. For example, dropping in a test file might return the following:
+
+`index: '0' `
+`codec_name: 'h264' `
+`codec_long_name: 'H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10' `
+`profile: 'Main' `
+`codec_type: 'video' `
+`codec_time_base: '72001/180000' `
+`codec_tag_string: 'avc1' `
+`codec_tag: '0x31637661' `
+`width: '32' `
+`height: '32' `
+
+If you're looking to exclude files like this from being converted, then you can put several file properties into the "Exclude files with any or all of these properties" box and check the checkbox next to 'all' instead of 'any', like so:
+
+![Screenshot](https://i.imgur.com/VRPZNqC.png)
+
+
 
                            
 ## Copy filtered files to destination?
@@ -123,11 +149,15 @@ If you select this option, then files which have been excluded from conversion w
 
 ## Replace original file if converted file is smaller?(Compress attempt)?
 
+Please check [this](https://github.com/HaveAGitGat/HBBatchBeast/issues/31) when using this feature. In essence, make sure your destination folder is not the same as/or within, your source folder or it won't work properly.
+
 Select this checkbox if you'd like HBBB to automatically replace the original source file if the new file is smaller. If the new file is not smaller, then it will be left in the destination folder. 
 
 Once HBBB has attempted to compress a specific file, it will add that file path to a cache so that it won't be attempted again in future. You can view/edit/clear the cache using the yellow buttons.
 
 ## Replace original file always?
+
+Again, please check [this](https://github.com/HaveAGitGat/HBBatchBeast/issues/31) when using this feature. In essence, make sure your destination folder is not the same as/or within, your source folder or it won't work properly.
 
 The original file will be replaced regardless of whether the new file is larger or smaller.
 
