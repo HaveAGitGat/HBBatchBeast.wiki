@@ -221,9 +221,9 @@ This first carries out the "Scan only" step and will then proceed with convertin
 
 # Video health check
 
-There is also a health check feature which can scan for corrupt video files using Handbrakes's '--scan' feature, although this is not always accurate.
+This feature can scan for corrupt video files using HandBrake's '--scan' feature, although this is not always accurate. It also uses FFprobe to provide a second reference point. If both FFprobe and HandBrake fail then there is a high chance that the file is corrupt.
 
-This uses Handbrakes inbuilt '--scan' feature it uses to scan a video for information. If an error is thrown during this process, the file may be corrupt. It is not 100% accurate so should only be used as guidance. For example, MPEG files consistently give errors even though the files are fine.
+Note that HandBrake often incorrectly identifies MPEG files as corrupt, but FFprobe should show these files are fine.
 
 ## Move corrupt files into the following folder?
 
