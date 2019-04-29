@@ -156,7 +156,24 @@ If you're looking to exclude files like this from being converted, then you can 
                            
 ## Copy filtered files to destination?
 
-If you select this option, then files which have been excluded from conversion will be copied directly to the destination folder. Note this also applies to files excluded because they don't meet the "Include" property conditions so don't accidentally copy you're entire library when you're only trying to convert a few files.
+If you select this option, then files which have been excluded from conversion will be copied directly to the destination folder.  This applies to the following three filters:
+
+`Exclude file names which include any of these words`
+
+`Include files with any or all of these properties`
+
+`Exclude files with any or all of these properties`
+
+
+Note this also applies to files excluded because they don't meet the "Include" property conditions of the above so don't accidentally copy you're entire library when you're only trying to convert a few files.
+
+The copy function does to apply to the following filters:
+
+`Include these file types`
+
+`Exclude files smaller than (MB)`
+
+`Exclude files larger than (MB)`
 
 ## Replace original file if converted file is smaller?(Compress attempt)?
 
