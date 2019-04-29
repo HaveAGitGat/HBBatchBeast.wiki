@@ -130,6 +130,7 @@ This is a small tool to analyse file properties with in order to help you determ
 `codec_name: 'h264' `
 
 `codec_long_name: 'H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10' `
+
 `profile: 'Main' `
 
 `codec_type: 'video' `
