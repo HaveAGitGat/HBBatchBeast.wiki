@@ -126,14 +126,22 @@ The opposite of the above.
 This is a small tool to analyse file properties with in order to help you determine which properties you'd like to include/exclude in the above options. It uses FFprobe to return information. Drag and drop files into the grey box to analyse them. For example, dropping in a test file might return the following:
 
 `index: '0' `
+
 `codec_name: 'h264' `
+
 `codec_long_name: 'H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10' `
 `profile: 'Main' `
+
 `codec_type: 'video' `
+
 `codec_time_base: '72001/180000' `
+
 `codec_tag_string: 'avc1' `
+
 `codec_tag: '0x31637661' `
+
 `width: '32' `
+
 `height: '32' `
 
 If you're looking to exclude files like this from being converted, then you can put several file properties into the "Exclude files with any or all of these properties" box and check the checkbox next to 'all' instead of 'any', like so:
