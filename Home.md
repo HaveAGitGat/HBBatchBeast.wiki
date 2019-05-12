@@ -18,7 +18,7 @@ macOS:
 
 `/Users/haveagitgat/Desktop/Input`
 
-The source folder path is expandable (press enter to create a new line). If you want to specify multiple source folders, make sure each source folder path is on its own line.
+The source folder path box is expandable (press enter to create a new line). If you want to specify multiple source folders, make sure each source folder path is on its own line.
 
 # Batch conversion & Folder watching
 
