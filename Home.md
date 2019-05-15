@@ -171,7 +171,7 @@ If you select this option, then files which have been excluded from conversion w
 
 Note this also applies to files excluded because they don't meet the "Include" property conditions of the above so don't accidentally copy you're entire library when you're only trying to convert a few files.
 
-The copy function does only apply to the following filters:
+The copy feature does not apply to the following filters:
 
 `Include these file types`
 
