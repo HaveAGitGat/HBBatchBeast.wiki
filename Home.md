@@ -59,6 +59,10 @@ If "Custom preset" then you need to enter your own custom preset. HBBB covers th
 
 `-Z "Very Fast 480p30"`
 
+If using FFmpeg, you need to separate the input and output parameters with a comma. Such as:
+
+`-r 1,-r 24`
+
 You can also link to a custom preset that's been exported from the official HandBrake GUI application for example:
 
 `--preset-import-file "C:\Users\HaveAGitGat\Desktop\testpreset.json" -Z "My Preset"`  
@@ -76,10 +80,6 @@ etc
 
 See the following image for guidance:                           
 https://imgur.com/a/2tl8dIw
-
-If using FFmpeg, you need to separate the input and output parameters with a comma. Such as:
-
-`-r 1,-r 24`
 
 If using graphics card encoding (such as NVENC), then you may need to reduce the number of HandBrake instances (try 2 or fewer) due to memory limitations.
 
