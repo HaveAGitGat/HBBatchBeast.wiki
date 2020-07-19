@@ -1,9 +1,9 @@
 -------------------------------------------------------------
 INSTALLATION - Windows:
 
-Step 1:Download hbbatchbeast:
+Step 1:Download hbbatchbeast-Windows.7z from the release page and extract it:
 
-<a class="gumroad-button" href="https://gum.co/xfMXJ">Download HBBatchBeast</a>
+https://github.com/HaveAGitGat/HBBatchBeast/releases
 
 Step 2:Run HBBatchBeast.exe
 
@@ -28,7 +28,7 @@ Press enter and wait for it to complete.
 
 Step 2:Download hbbatchbeast-macOS.dmg from the release page:
 
-<a class="gumroad-button" href="https://gum.co/xfMXJ">Download HBBatchBeast</a>
+https://github.com/HaveAGitGat/HBBatchBeast/releases
 
 Step 3:Install the package
 
@@ -63,7 +63,7 @@ Press enter and wait for it to complete.
 
 Step 2:Download hbbatchbeast-Linux.deb from the release page:
 
-<a class="gumroad-button" href="https://gum.co/xfMXJ">Download HBBatchBeast</a>
+https://github.com/HaveAGitGat/HBBatchBeast/releases
 
 Step 3:Install the package
 
